@@ -15,7 +15,8 @@
 | **2025-10-28** | 矫佳庚 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
 | **2025-11-04** | 刘思江 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
 | **2025-11-11** | 王梓轩 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
-| **2025-11-18** | 张寒松 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
+| **2025-11-18** | 张寒松 | Importance of Shot Noise in the Search for an Isotropic Stochastic Gravitational-Wave Background with Next Generation Detectors | `arXiv:2509.15014
+` | _待确定_ |  |
 | **2025-11-25** | 陈举 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
 | **2025-12-02** | 梁清源 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ | 学期末总结 |
 
