@@ -1,14 +1,12 @@
 # GWDA Journal Club 排班表 - 2025年秋季学期
 
-*最后更新：2025-09-10*
-
 ## 📅 排班安排表
 
 | Date | Presenter | Paper Title | arXiv ID | Backup Papers | Notes |
 |------|-----------|-------------|----------|---------------|--------|
 | **2025-09-23** | 乔迈 | Coherent injection of magnetic noise and its impact on gravitational-wave searches | `arXiv:2505.11903` | `arXiv:2411.11746`, `arXiv:2508.20721` | 开学第一周 |
-| **2025-09-23** | 程功 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
-| **2025-09-30** | 张加楠 | [Modular global-fit pipeline for LISA data analysis](https://arxiv.org/abs/2501.10277) | `arXiv:2501.10277` | _待确定_ |  |
+| **2025-09-30** | 程功 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
+| **2025-10-07** | 张加楠 | [Modular global-fit pipeline for LISA data analysis](https://arxiv.org/abs/2501.10277) | `arXiv:2501.10277` | _待确定_ |  |
 | **2025-10-07** | 陈迪 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ | 国庆节后 |
 | **2025-10-14** | 黎根亮 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
 | **2025-10-21** | 宋其民 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
