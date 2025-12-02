@@ -5,13 +5,13 @@
 | Date | Presenter | Paper Title | arXiv ID | Backup Papers | Notes |
 |------|-----------|-------------|----------|---------------|--------|
 | **2025-09-23** | 乔迈 | Coherent injection of magnetic noise and its impact on gravitational-wave searches | `arXiv:2505.11903` | `arXiv:2411.11746`, `arXiv:2508.20721` | 开学第一周 |
-| **2025-09-30** | 程功 | _待选择_ | `arXiv:2503.14179` | _待确定_ |  |
+| **2025-09-30** | 程功 | [Gravitational-wave Extraction using Independent Component Analysis](https://inspirehep.net/literature/2901536) | `arXiv:2503.14179` | _待确定_ |  |
 | **2025-10-28** | 张加楠 | [Modular global-fit pipeline for LISA data analysis](https://arxiv.org/abs/2501.10277) | `arXiv:2501.10277` | _待确定_ |  |
-| **2025-11-04** | 陈迪 | _待选择_ | `arXiv:2008.02482` | _待确定_ | 国庆节后 |
-| **2025-11-11** | 黎根亮 | _待选择_ | `arXiv:2509.17606` | _待确定_ |  |
-| **2025-11-18** | 宋其民 | _待选择_ | `arXiv:2402.16533` | _待确定_ |  |
-| **2025-11-25** | 矫佳庚 | _待选择_ | `arXiv:2511.15890` | _待确定_ |  |
-| **2025-12-02** | 刘思江 | _待选择_ | `arXiv:2511.03262` | _待确定_ |  |
+| **2025-11-04** | 陈迪 | [Ultralight vector dark matter search with auxiliary length channels of gravitational wave detectors](https://inspirehep.net/literature/1810354) | `arXiv:2008.02482` | _待确定_ | 国庆节后 |
+| **2025-11-11** | 黎根亮 | [Neural likelihood estimators for flexible gravitational wave data analysis](https://inspirehep.net/literature/2972073) | `arXiv:2509.17606` | _待确定_ |  |
+| **2025-11-18** | 宋其民 | [Visualization of time-frequency structures in gravitational wave signals](https://inspirehep.net/literature/2762132) | `arXiv:2402.16533` | _待确定_ |  |
+| **2025-11-25** | 矫佳庚 | [Ten years of extreme gravity tests of general theory of relativity with gravitational-wave observations](https://inspirehep.net/literature/3085106) | `arXiv:2511.15890` | _待确定_ |  |
+| **2025-12-02** | 刘思江 | [The First Upper Bound on the Non-Stationary Gravitational Wave Background and its Implication on the High Redshift Binary Black Hole Merger Rate](https://inspirehep.net/literature/3079116) | `arXiv:2511.03262` | _待确定_ |  |
 | **2025-11-11** | 王梓轩 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
 | **2025-11-18** | 张寒松 | Importance of Shot Noise in the Search for an Isotropic Stochastic Gravitational-Wave Background with Next Generation Detectors | `arXiv:2509.15014` | _待确定_ |  |
 | **2025-11-25** | 陈举 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
