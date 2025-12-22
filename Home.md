@@ -13,7 +13,7 @@
 | **2025-11-25** | 矫佳庚 | [Ten years of extreme gravity tests of general theory of relativity with gravitational-wave observations](https://inspirehep.net/literature/3085106) | `arXiv:2511.15890` | _待确定_ |  |
 | **2025-12-02** | 刘思江 | [The First Upper Bound on the Non-Stationary Gravitational Wave Background and its Implication on the High Redshift Binary Black Hole Merger Rate](https://inspirehep.net/literature/3079116) | `arXiv:2511.03262` | _待确定_ |  |
 | **2025-12-09** | 王梓轩 | [Ab uno disce omnes: Single-harmonic search for extreme mass-ratio inspirals](https://inspirehep.net/literature/3072984) | `arXiv:2510.20891` | _待确定_ |  |
-| **2025-12-16** | 吴靖怡 | [Time-Averaged Template for Stochastic Gravitational-Wave Background Detection in Space-Based Interferometers](https://inspirehep.net/literature/2971061) | `arXiv:2512.08521` | _待确定_ |  |
+| **2025-12-16** | 吴靖怡 | [Time-Averaged Template for Stochastic Gravitational-Wave Background Detection in Space-Based Interferometers](https://inspirehep.net/literature/3091121) | `arXiv:2512.08521` | _待确定_ |  |
 | **2025-12-23** | 张寒松 | [Importance of Shot Noise in the Search for an Isotropic Stochastic Gravitational-Wave Background with Next Generation Detectors](https://inspirehep.net/literature/2971061) | `arXiv:2509.15014` | _待确定_ |  |
 | **2025-12-30** | 陈举 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
 | **2026-01-06** | 梁清源 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ | 学期末总结 |
