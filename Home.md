@@ -15,8 +15,8 @@
 | **2025-12-09** | 王梓轩 | [Ab uno disce omnes: Single-harmonic search for extreme mass-ratio inspirals](https://inspirehep.net/literature/3072984) | `arXiv:2510.20891` | _待确定_ |  |
 | **2025-12-16** | 吴靖怡 | [Time-Averaged Template for Stochastic Gravitational-Wave Background Detection in Space-Based Interferometers](https://inspirehep.net/literature/3091121) | `arXiv:2512.08521` | _待确定_ |  |
 | **2025-12-23** | 张寒松 | [Importance of Shot Noise in the Search for an Isotropic Stochastic Gravitational-Wave Background with Next Generation Detectors](https://inspirehep.net/literature/2971061) | `arXiv:2509.15014` | _待确定_ |  |
-| **2025-12-30** | 陈举 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ |  |
-| **2026-01-06** | 梁清源 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ | 学期末总结 |
+| **2025-12-30** | 陈举 | [Scalable data-analysis framework for long-duration gravitational waves from compact binaries using short Fourier transforms](https://inspirehep.net/literature/2921117) | `arXiv:2502.11823` | _待确定_ |  |
+| **2026-01-13** | 梁清源 | _待选择_ | `arXiv:XXXX.XXXXX` | _待确定_ | 学期末总结 |
 
 ---
 
