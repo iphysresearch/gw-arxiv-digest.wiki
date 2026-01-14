@@ -13,25 +13,26 @@
 | **2026-01-27** | 张寒松 Hansong Zhang |  | `arXiv:` | |  |
 | **2026-02-03** | Qingyuan Liang |  | `arXiv:` |  |  |
 | **2026-02-10** | 王梓轩 |  | `arXiv:` |  |  |
-| **2025-11-11** | 宋其民 Qimin Song |  | `arXiv:` |  |  |
-| **2025-11-18** | 程功 |  | `arXiv:` |  |
-| **2025-11-25** | 陈举 |  | `arXiv:` |  |
-| **2025-12-02** | 毕研晨 Yan-Chen Bi |  | `arXiv:` |  |  |
-| **2025-12-09** | 黎根亮 |  | `arXiv:` |  |
-| **2025-12-16** | 吴靖怡 |  | `arXiv:` |  |  |
-| **2025-12-23** | 陈迪 |  | `arXiv:` | |  |
-| **2025-12-30** | Andrew |  | `arXiv:` |  |  |
-| **2026-01-13** | 刘思江 Sijiang Liu |  | `arXiv:` |  |  |
-| **2026-01-13** | 张加楠 Jianan Zhang |  | `arXiv:` |  |  |
-| **2026-01-13** | Nilanjandev Bhaumik |  | `arXiv:` |  |  |
+| **2026-02-24** | 宋其民 Qimin Song |  | `arXiv:` |  |  |
+| **2026-03-03** | 程功 |  | `arXiv:` |  |
+| **2026-03-10** | 陈举 |  | `arXiv:` |  |
+| **2026-03-17** | 毕研晨 Yan-Chen Bi |  | `arXiv:` |  |  |
+| **2026-03-24** | 黎根亮 |  | `arXiv:` |  |
+| **2026-03-31** | 吴靖怡 |  | `arXiv:` |  |  |
+| **2026-04-7** | 陈迪 |  | `arXiv:` | |  |
+| **2026-04-14** | Andrew |  | `arXiv:` |  |  |
+| **2026-04-21** | 刘思江 Sijiang Liu |  | `arXiv:` |  |  |
+| **2026-04-28** | 张加楠 Jianan Zhang |  | `arXiv:` |  |  |
+| **2026-05-05** | Nilanjandev Bhaumik |  | `arXiv:` |  |  |
 
 ---
 
+
 ## **To the presenter**：
-- **Topics**: Any recent papers on gravitional wave data analysis are welcome to share during the journal club. 
-- **Announcement**: Please determin the paper you will talk in the next week's journal club latest before Friday and update the schedule page so the others can also try to get familiar with the topic in advance.
-- **Agenda** Each presenter will be the host and give a presentation of no more than 45 min with an additional 30 min discussion and 45 min going through the recent arxiv papers vetoed by the journal club members. We will finish in two hours. 
-- **Benty-field**: For people we are going to join the next journal club, please vote the  
+- **Topics**: Any recent papers on gravitational wave data analysis are welcome to share during the journal club.
+- **Announcement**: Please determine the paper you will talk about in next week's journal club latest before Friday and update the schedule page so the others can also try to get familiar with the topic in advance.
+- **Agenda** Each presenter will be the host and give a presentation of no more than 45 min with an additional 30 min discussion and 45 min going through the recent arxiv papers vetoed by the journal club members. We will finish in two hours.
+- **Benty-field**: For people who are going to join the next week's journal club, please vote the
 - **Uploading slides**: Don't forget to upload your slides to our [mattermost channel](https://mattermost.ictp-ap.org/tdc/channels/journal-club) before or after you finish your presentation.
 
 
