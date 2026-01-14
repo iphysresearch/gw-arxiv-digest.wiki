@@ -37,7 +37,7 @@
 
 
 ## 🏫 **When and where**：
-- **Time**: From 14:30 to 16:30 every Tuesday
-- **Meeting room**: UCAS, Zhongguancun campus, Building #6, 2nd floor, room 205
+- **Time**: From 14:30 to 16:30 every Tuesday.
+- **Meeting room**: UCAS, Zhongguancun campus, Building #6, 2nd floor, room 205.
 
 ---
