@@ -12,8 +12,8 @@
 | **2026-01-20** | 乔迈 Mai Qiao |  | `arXiv:` |  |  |
 | **2026-01-27** | 张寒松 Hansong Zhang |  | `arXiv:` | |  |
 | **2026-02-03** | Qingyuan Liang |  | `arXiv:` |  |  |
-| **2026-02-10** | 王梓轩 |  | `arXiv:` |  |  |
-| **2026-02-24** | 宋其民 Qimin Song |  | `arXiv:` |  |  |
+| **2026-02-10** | 王梓轩 |  | `arXiv:` |  | The last talk before Chinese New Year |
+| **2026-02-24** | 宋其民 Qimin Song |  | `arXiv:` |  | The first talk after Chinese New Year |
 | **2026-03-03** | 程功 |  | `arXiv:` |  |
 | **2026-03-10** | 陈举 |  | `arXiv:` |  |
 | **2026-03-17** | 毕研晨 Yan-Chen Bi |  | `arXiv:` |  |  |
