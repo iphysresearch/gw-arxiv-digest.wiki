@@ -31,7 +31,7 @@
 ## 📋 **To the presenter**：
 - **Topics**: Any recent papers on gravitational wave data analysis are welcome to share during the journal club.
 - **Announcement**: Please determine the paper that you will talk about in next week's journal club latest before Friday and update the schedule page so the others can try to get familiar with the topics in advance.
-- **Agenda** Each presenter will host the journal club and give a presentation of no more than 45 min with an additional 30 min discussion and 45 min going through the recent arxiv papers voted by the journal club members. We will finish in two hours.
+- **Agenda**: Each presenter will host the journal club and give a presentation of no more than 45 min with an additional 30 min discussion and 45 min going through the recent arxiv papers voted by the journal club members. We will finish in two hours.
 - **Benty-field**: Please vote the arxiv papers this week that you believe we should go through during the next week's journal club.  
 - **Uploading slides**: Don't forget to upload your slides to our [mattermost channel](https://mattermost.ictp-ap.org/tdc/channels/journal-club) before or after you finish your presentation.
 
