@@ -9,7 +9,7 @@
 
 | Date | Presenter | Paper Title | arXiv ID | Backup Papers | Notes |
 |------|-----------|-------------|----------|---------------|--------|
-| **2026-01-20** | 乔迈 Mai Qiao |  | `arXiv:` |  |  |
+| **2026-01-20** | 乔迈 Mai Qiao | [Uncertainty in predicting the stochastic gravitational wave background from compact binary coalescences](https://inspirehep.net/literature/3034025) | `arXiv:2510.02163` | `arXiv:2411.11746` |  |
 | **2026-01-27** | 张寒松 Hansong Zhang |  | `arXiv:` | |  |
 | **2026-02-03** | Qingyuan Liang |  | `arXiv:` |  |  |
 | **2026-02-10** | 王梓轩 |  | `arXiv:` |  | Last talk before Chinese New Year |
