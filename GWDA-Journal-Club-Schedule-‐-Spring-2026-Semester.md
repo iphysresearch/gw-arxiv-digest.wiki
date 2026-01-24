@@ -10,7 +10,7 @@
 | Date | Presenter | Paper Title | arXiv ID | Backup Papers | Notes |
 |------|-----------|-------------|----------|---------------|--------|
 | **2026-01-20** | 乔迈 Mai Qiao | [Uncertainty in predicting the stochastic gravitational wave background from compact binary coalescences](https://inspirehep.net/literature/3034025) | `arXiv:2510.02163` | `arXiv:2411.11746` |  |
-| **2026-01-27** | 张寒松 Hansong Zhang | [Model-agnostic gravitational-wave background characterization algorithm](https://inspirehep.net/literature/2944898) | `arXiv: 2507.08095 ` | |  |
+| **2026-01-27** | 张寒松 Hansong Zhang | [Model-agnostic gravitational-wave background characterization algorithm](https://inspirehep.net/literature/2944898) | `arXiv:2507.08095 ` | |  |
 | **2026-02-03** | Qingyuan Liang | [Isotropic stochastic gravitational wave background reconstruction for Taiji constellation](https://inspirehep.net/literature/3096875) | `arXiv:2601.00169` |  |  |
 | **2026-02-10** | 王梓轩 |  | `arXiv:` |  | Last talk before Chinese New Year |
 | **2026-02-24** | 宋其民 Qimin Song |  | `arXiv:` |  | First talk after Chinese New Year |
