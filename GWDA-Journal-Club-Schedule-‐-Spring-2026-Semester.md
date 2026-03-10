@@ -13,8 +13,8 @@
 | **2026-01-27** | 张寒松 Hansong Zhang | [Model-agnostic gravitational-wave background characterization algorithm](https://inspirehep.net/literature/2944898) | `arXiv:2507.08095 ` | |  |
 | **2026-02-03** | Qingyuan Liang | [Isotropic stochastic gravitational wave background reconstruction for Taiji constellation](https://inspirehep.net/literature/3096875) | `arXiv:2601.00169` |  | Last talk before Chinese New Year |
 | **2026-03-10** | 王梓轩 |  | `arXiv:` |  | First talk after Chinese New Year |
-| **2026-03-17** | 宋其民 Qimin Song |  | `arXiv:` |  |  |
-| **2026-03-24** | 程功 |  | `arXiv:` |  |
+| **2026-03-17** | 程功 |  | `arXiv:` |  |  |
+| **2026-03-24** | 宋其民 Qimin Song |  | `arXiv:` |  |
 | **2026-03-31** | 陈举 |  | `arXiv:` |  |
 | **2026-04-07** | 毕研晨 Yan-Chen Bi |  | `arXiv:` |  |  |
 | **2026-04-14** | 黎根亮 |  | `arXiv:` |  |
