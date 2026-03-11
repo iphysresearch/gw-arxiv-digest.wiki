@@ -15,16 +15,16 @@
 | **2026-03-10** | 王梓轩 | [Constructing a gravitational wave analysis pipeline for extremely large mass ratio inspirals](https://inspirehep.net/literature/3113324) | `arXiv:2601.22464` |  | First talk after Chinese New Year |
 | **2026-03-17** | 程功 |  | `arXiv:` |  |  |
 | **2026-03-24** | 宋其民 Qimin Song |  | `arXiv:` |  |
-| **2026-03-31** | 陈举 |  | `arXiv:` |  |
-| **2026-04-07** | 毕研晨 Yan-Chen Bi |  | `arXiv:` |  |  |
-| **2026-04-14** | 黎根亮 |  | `arXiv:` |  |
-| **2026-04-21** | 吴靖怡 |  | `arXiv:` |  |  |
-| **2026-04-28** | 陈迪 |  | `arXiv:` | |  |
-| **2026-05-05** | Andrew |  | `arXiv:` |  |  |
-| **2026-05-12** | 刘思江 Sijiang Liu |  | `arXiv:` |  |  |
-| **2026-05-19** | 张加楠 Jianan Zhang |  | `arXiv:` |  |  |
-| **2026-05-26** | Nilanjandev Bhaumik |  | `arXiv:` |  |  |
-
+| **2026-03-31** | Charchit   | `arXiv:` |  |
+| **2026-04-07** | 毕研晨 Yan-Chen Bi | | `arXiv:` | |
+| **2026-04-14** | 陈举 | | `arXiv:` | |
+| **2026-04-21** | 黎根亮 | | `arXiv:` | |
+| **2026-04-28** | 吴靖怡 | | `arXiv:` | |
+| **2026-05-05** | 陈迪 | | `arXiv:` | |
+| **2026-05-12** | 刘思江 Sijiang Liu | | `arXiv:` | |
+| **2026-05-19** | 张加楠 Jianan Zhang | | `arXiv:` | |
+| **2026-05-26** | Andrew | | `arXiv:` | |
+| **2026-06-02** | Nilanjandev Bhaumik | | `arXiv:` | |
 ---
 
 
