@@ -14,8 +14,8 @@
 | **2026-02-03** | Qingyuan Liang | [Isotropic stochastic gravitational wave background reconstruction for Taiji constellation](https://inspirehep.net/literature/3096875) | `arXiv:2601.00169` |  | Last talk before Chinese New Year |
 | **2026-03-10** | 王梓轩 | [Constructing a gravitational wave analysis pipeline for extremely large mass ratio inspirals](https://inspirehep.net/literature/3113324) | `arXiv:2601.22464` |  | First talk after Chinese New Year |
 | **2026-03-17** | 程功 | [Efficient waveforms for asymmetric-mass eccentric equatorial inspirals into rapidly spinning black holes](https://inspirehep.net/literature/2933397) | `arXiv:2506.09470` | |  |
-| **2026-03-24** | 宋其民 Qimin Song |  | `arXiv:` |  |
-| **2026-03-31** | Charchit   | | `arXiv:` |  |
+| **2026-03-24** | 宋其民 Qimin Song | [Single-harmonic search for extreme mass-ratio inspirals](https://inspirehep.net/literature/3072984) | `arXiv:2510.20891` |  |
+| **2026-03-31** | Charchit | | `arXiv:` |  |
 | **2026-04-07** | 毕研晨 Yan-Chen Bi | | `arXiv:` | |
 | **2026-04-14** | 黎根亮 | | `arXiv:` | |
 | **2026-04-21** | 吴靖怡 | | `arXiv:` | |
