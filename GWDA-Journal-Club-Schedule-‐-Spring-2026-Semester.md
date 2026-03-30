@@ -15,16 +15,16 @@
 | **2026-03-10** | 王梓轩 | [Constructing a gravitational wave analysis pipeline for extremely large mass ratio inspirals](https://inspirehep.net/literature/3113324) | `arXiv:2601.22464` |  | First talk after Chinese New Year |
 | **2026-03-17** | 程功 | [Efficient waveforms for asymmetric-mass eccentric equatorial inspirals into rapidly spinning black holes](https://inspirehep.net/literature/2933397) | `arXiv:2506.09470` | |  |
 | **2026-03-24** | 宋其民 Qimin Song | [Single-harmonic search for extreme mass-ratio inspirals](https://inspirehep.net/literature/3072984) | `arXiv:2510.20891` |  |
-| **2026-03-31** | Charchit | | `arXiv:` |  |
-| **2026-04-07** | 毕研晨 Yan-Chen Bi | | `arXiv:` | |
-| **2026-04-14** | 黎根亮 | | `arXiv:` | |
-| **2026-04-21** | 吴靖怡 | | `arXiv:` | |
-| **2026-04-28** | 陈迪 | | `arXiv:` | |
-| **2026-05-05** | 陈举 | | `arXiv:` | |
-| **2026-05-12** | 刘思江 Sijiang Liu | | `arXiv:` | |
-| **2026-05-19** | 张加楠 Jianan Zhang | | `arXiv:` | |
-| **2026-05-26** | Andrew | | `arXiv:` | |
-| **2026-06-02** | Nilanjandev Bhaumik | | `arXiv:` | |
+| **2026-04-07** | Charchit | [Three-band dark-siren cosmology with intermediate-mass black hole binaries: synergy of Taiji, LGWA, and Einstein Telescope](https://inspirehep.net/literature/3129173) | `arXiv:2603.13080` |  |
+| **2026-04-14** | 毕研晨 Yan-Chen Bi | | `arXiv:` | |
+| **2026-04-21** | 黎根亮 | | `arXiv:` | |
+| **2026-04-28** | 吴靖怡 | | `arXiv:` | |
+| **2026-05-05** | 陈迪 | | `arXiv:` | |
+| **2026-05-12** | 陈举 | | `arXiv:` | |
+| **2026-05-19** | 刘思江 Sijiang Liu | | `arXiv:` | |
+| **2026-05-26** | 张加楠 Jianan Zhang | | `arXiv:` | |
+| **2026-06-02** | Andrew | | `arXiv:` | |
+| **2026-06-09** | Nilanjandev Bhaumik | | `arXiv:` | |
 ---
 
 
