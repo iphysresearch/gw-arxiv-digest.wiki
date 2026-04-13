@@ -16,7 +16,7 @@
 | **2026-03-17** | 程功 | [Efficient waveforms for asymmetric-mass eccentric equatorial inspirals into rapidly spinning black holes](https://inspirehep.net/literature/2933397) | `arXiv:2506.09470` | |  |
 | **2026-03-24** | 宋其民 Qimin Song | [Single-harmonic search for extreme mass-ratio inspirals](https://inspirehep.net/literature/3072984) | `arXiv:2510.20891` |  |
 | **2026-04-07** | Charchit | [Three-band dark-siren cosmology with intermediate-mass black hole binaries: synergy of Taiji, LGWA, and Einstein Telescope](https://inspirehep.net/literature/3129173) | `arXiv:2603.13080` |  |
-| **2026-04-14** | 毕研晨 Yan-Chen Bi | | `arXiv:` | |
+| **2026-04-14** | 毕研晨 Yan-Chen Bi | [Addressing leakage and mode suppression in angular power spectrum estimation for gravitational-wave backgrounds using pulsar timing arrays](https://arxiv.org/abs/2602.20075) | `arXiv:2602.20075` | |
 | **2026-04-21** | 黎根亮 | | `arXiv:` | |
 | **2026-04-28** | 吴靖怡 | | `arXiv:` | |
 | **2026-05-05** | 陈迪 | | `arXiv:` | |
