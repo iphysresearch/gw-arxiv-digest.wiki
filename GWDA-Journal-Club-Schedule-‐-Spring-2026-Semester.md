@@ -18,13 +18,13 @@
 | **2026-04-07** | Charchit | [Three-band dark-siren cosmology with intermediate-mass black hole binaries: synergy of Taiji, LGWA, and Einstein Telescope](https://inspirehep.net/literature/3129173) | `arXiv:2603.13080` |  |
 | **2026-04-14** | 毕研晨 Yan-Chen Bi | [Addressing leakage and mode suppression in angular power spectrum estimation for gravitational-wave backgrounds using pulsar timing arrays](https://arxiv.org/abs/2602.20075) | `arXiv:2602.20075` | |
 | **2026-04-21** | 黎根亮 | [Real-Time Gravitational Wave Science with Neural Posterior Estimation](https://inspirehep.net/literature/1870159) | `arXiv:2106.12594` | |
-| **2026-04-28** | 吴靖怡 | | `arXiv:` | |
-| **2026-05-05** | 陈迪 | | `arXiv:` | |
-| **2026-05-12** | 陈举 | | `arXiv:` | |
-| **2026-05-19** | 刘思江 Sijiang Liu | | `arXiv:` | |
-| **2026-05-26** | 张加楠 Jianan Zhang | | `arXiv:` | |
-| **2026-06-02** | Andrew | | `arXiv:` | |
-| **2026-06-09** | Nilanjandev Bhaumik | | `arXiv:` | |
+| **2026-04-28** | 吴靖怡 | [Statistics of time and frequency-averaged spectra in gravitational-wave background searches](https://inspirehep.net/literature/3119941) | `arXiv:2602.12781` | |
+| **2026-05-12** | 陈迪 | | `arXiv:` | |
+| **2026-05-19** | 陈举 | | `arXiv:` | |
+| **2026-05-26** | 刘思江 Sijiang Liu | | `arXiv:` | |
+| **2026-06-02** | 张加楠 Jianan Zhang | | `arXiv:` | |
+| **2026-06-09** | Andrew | | `arXiv:` | |
+| **2026-06-16** | Nilanjandev Bhaumik | | `arXiv:` | |
 ---
 
 
