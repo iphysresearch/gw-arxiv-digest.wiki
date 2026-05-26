@@ -20,7 +20,7 @@
 | **2026-04-21** | 黎根亮 | [Real-Time Gravitational Wave Science with Neural Posterior Estimation](https://inspirehep.net/literature/1870159) | `arXiv:2106.12594` | |
 | **2026-04-28** | 吴靖怡 | [Statistics of time and frequency-averaged spectra in gravitational-wave background searches](https://inspirehep.net/literature/3119941) | `arXiv:2602.12781` | |
 | **2026-05-19** | 陈迪 | Introduction to the noise in LIGO detectors | `arXiv:` | |
-| **2026-05-26** | 陈举 | | `arXiv:` | |
+| **2026-05-26** | 陈举 | [Simulation-based inference for stochastic gravitational wave background data analysis](https://inspirehep.net/literature/2698198) | `arXiv:2309.07954` | |
 | **2026-06-02** | 刘思江 Sijiang Liu | | `arXiv:` | |
 | **2026-06-09** | 张加楠 Jianan Zhang | | `arXiv:` | |
 | **2026-06-16** | Andrew | | `arXiv:` | |
