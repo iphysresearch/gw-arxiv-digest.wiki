@@ -22,7 +22,7 @@
 | **2026-05-19** | 陈迪 | Introduction to the noise in LIGO detectors | `arXiv:` | |
 | **2026-05-26** | 陈举 | [Simulation-based inference for stochastic gravitational wave background data analysis](https://inspirehep.net/literature/2698198) | `arXiv:2309.07954` | |
 | **2026-06-02** | 刘思江 Sijiang Liu | [Merger rate of initially clustered primordial black holes for the two-body channel](https://inspirehep.net/literature/3147606) | `arXiv:2604.19316` | |
-| **2026-06-09** | 张加楠 Jianan Zhang |[A Foundation for Gravitational-Wave Population Inference within the LISA Global Fit]（https://arxiv.org/pdf/2604.03390） | `arXiv:2604.03390` | |
+| **2026-06-09** | 张加楠 Jianan Zhang |[A Foundation for Gravitational-Wave Population Inference within the LISA Global Fit](https://arxiv.org/pdf/2604.03390)| `arXiv:2604.03390` | |
 | **2026-06-16** | Andrew | | `arXiv:` | |
 ---
 
